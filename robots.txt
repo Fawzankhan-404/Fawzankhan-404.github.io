@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fawzankhan-404.github.io/sitemap.xml
+Sitemap: https://fawzankhan-404.github.io/browser-everyday-toolkit/sitemap.xml
