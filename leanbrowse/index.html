@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#edf5ff">
+<title>LeanBrowse | Browser Automation Skill for AI Coding Agents</title>
+<meta name="description" content="Install LeanBrowse, an open-source browser workflow skill for Codex, Claude Code, and Antigravity. Use Playwright and Chromium with focused page inspection.">
+<link rel="canonical" href="https://fawzankhan-404.github.io/leanbrowse/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LeanBrowse | Browser Automation Skill for AI Coding Agents">
+<meta property="og:description" content="A reusable workflow for AI coding agents that need to inspect websites without dumping entire pages into context.">
+<meta property="og:url" content="https://fawzankhan-404.github.io/leanbrowse/">
+<link rel="stylesheet" href="../assets/portfolio.css?v=20260909-release-2">
+<style>
+.lean-main { max-width: 68rem; margin-inline: auto; padding-block: clamp(1.1rem,4vw,2rem) 3rem; }
+.lean-crumb { display: inline-flex; min-height: 44px; align-items: center; font-weight: 600; }
+.lean-feature { margin-block: .65rem 1.4rem; padding: clamp(1.2rem,4vw,3rem); }
+.lean-feature h1 { max-width: none; font-size: clamp(2.6rem,8vw,5rem); }
+.lean-feature .role { margin-top: .35rem; }
+.lean-feature .capability { max-width: 60ch; }
+.lean-main .section { padding-top: clamp(2rem,5vw,3rem); }
+.lean-main h2 + p { margin-top: .6rem; }
+.lean-list { margin: .8rem 0 0; padding-inline-start: 1.35rem; color: var(--muted); }
+.lean-list li + li { margin-top: .45rem; }
+.lean-code { margin-block: 1rem; padding: .9rem 1rem; color: #e7f3ff; background: var(--ink); border-radius: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.lean-example { margin: .85rem 0 0; padding: .15rem 0 .15rem 1rem; border-inline-start: 3px solid var(--teal); }
+.lean-footer { margin-top: 2.5rem; padding-block: 1rem; border-top: 1px solid var(--line); }
+.lean-footer a, .lean-main p a { text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .lean-main .button { transition: none; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<main class="page-shell lean-main" id="main">
+<a class="lean-crumb" href="../">← Fawzan Khan’s portfolio</a>
+<header class="project-card lean-feature">
+<p class="eyebrow">Open source · MIT license</p>
+<h1>LeanBrowse</h1>
+<p class="role">Browser automation skill for AI coding agents</p>
+<p class="capability">When an agent only needs one status or form label, it doesn’t need the whole page. LeanBrowse gives Codex, Claude Code, Antigravity, and other compatible agents a workflow for getting the detail they need with fewer unnecessary page reads.</p>
+<div class="hero-actions">
+<a class="button button-primary" href="#install">Install the skill</a>
+<a class="button button-secondary" href="https://github.com/Fawzankhan-404/agent-browser-workflow">View source on GitHub</a>
+</div>
+</header>
+<section class="section" aria-labelledby="install">
+<h2 id="install">Install LeanBrowse</h2>
+<p>With Node.js and npm installed, run this command to add the skill to all three agents. Remove <code>--global</code> for a project-only install.</p>
+<pre class="lean-code"><code>npx skills add Fawzankhan-404/agent-browser-workflow --skill browser-efficient --global --agent antigravity --agent claude-code --agent codex</code></pre>
+<p>LeanBrowse provides instructions, not a browser connection. Use an existing browser tool or set up Playwright CLI and Chromium with the <a href="https://github.com/Fawzankhan-404/agent-browser-workflow/blob/main/docs/setup.md">complete setup guide</a>.</p>
+</section>
+<section class="section" aria-labelledby="workflow">
+<h2 id="workflow">How the workflow works</h2>
+<ol class="lean-list">
+<li>Use an API, connector, or search result first if it answers the question.</li>
+<li>When browsing is needed, reuse the session and group related actions.</li>
+<li>Read the relevant page state. Take another snapshot only when the page changes enough to matter.</li>
+</ol>
+</section>
+<section class="section" aria-labelledby="example">
+<h2 id="example">Try it on a pull request</h2>
+<p>After installing the skill in an agent that has browser access, try this:</p>
+<blockquote class="lean-example"><p>Use the browser-efficient skill. Check my open pull request’s review and CI status. Reuse the current browser session, read only the status and checks, and don’t change anything.</p></blockquote>
+<p>Want to measure the difference? Run the same task with and without the skill, then compare task success, page output, and usage reported by your agent platform. LeanBrowse does not claim a fixed token or credit saving. See the <a href="https://github.com/Fawzankhan-404/agent-browser-workflow/blob/main/docs/benchmark-template.md">benchmark template</a>.</p>
+</section>
+<footer class="lean-footer"><p>Built by <a href="../">Fawzan Khan</a>. <a href="https://github.com/Fawzankhan-404/agent-browser-workflow/blob/main/LICENSE">MIT license</a>.</p></footer>
+</main>
+</body>
+</html>
